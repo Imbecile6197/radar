@@ -32,8 +32,10 @@ Odinstalace: `flatpak uninstall --delete-data eu.libormacak.Radar`
 - **Vzduch:** vojenská letadla, nouzové kódy, rušení GPS, poplachy na Ukrajině a omezené prostory v Polsku.
 - **Moře:** sankcionované lodě a pomalá plavidla u podmořských kabelů.
 - **Další:** kybernetická varování, výpadky internetu, nebezpečné počasí, zemětřesení a radiace.
-- **Mapa:** přehrání posledních 24 hodin nebo 7 dní, sledování letadla, měření a výpis všeho v okolí bodu.
+- **Mapa:** přehrání posledních 24 hodin nebo 7 dní, živý pohyb letadel a lodí, 3D pohled, let za letadlem, zrychlený záznam provozu, měření a výpis všeho v okolí bodu.
 - **Upozornění:** podle závažnosti, země a okolí tvého místa, i se zavřeným oknem.
+
+![3D pohled na letadla s kondenzačními čarami nad Českem](screenshots/3d.png)
 
 ![Detail události se zdroji v tmavém vzhledu](screenshots/detail.png)
 
@@ -48,7 +50,7 @@ Odinstalace: `flatpak uninstall --delete-data eu.libormacak.Radar`
 
 ## Soukromí
 
-Radar nemá server, účet ani měření používání. Data stahuje tvůj počítač přímo od poskytovatelů, takže ti vidí tvou IP adresu jako při návštěvě webu. Tvoje místo a nastavení zůstávají v počítači.
+Radar nemá server, účet ani měření používání. Data stahuje tvůj počítač přímo od poskytovatelů, takže ti vidí tvou IP adresu jako při návštěvě webu. Když mapu přiblížíš, posílá Radar službě ADSB.lol střed a poloměr výřezu, aby dostal čerstvé polohy letadel. Tvoje uložené místo a nastavení zůstávají v počítači.
 
 Překlad cizojazyčných zpráv je volitelný a potřebuje vlastní klíč OpenAI nebo DeepL. Text zprávy se odešle vybrané službě, až když klikneš na překlad.
 

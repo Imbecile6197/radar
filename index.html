@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar</title>
+<style>
+  :root { color-scheme: light dark; --accent: #0b7a5f; }
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; }
+  header { display: flex; align-items: center; gap: 1rem; }
+  header img { width: 64px; height: 64px; }
+  h1 { margin: 0; }
+  a.button { display: inline-block; background: var(--accent); color: #fff; padding: .6rem 1.2rem;
+             border-radius: 999px; text-decoration: none; font-weight: 600; }
+  pre { background: color-mix(in srgb, currentColor 8%, transparent); padding: .8rem; border-radius: 8px;
+        overflow-x: auto; }
+  .shot { width: 100%; border-radius: 12px; }
+  .muted { opacity: .7; font-size: .9rem; }
+</style>
+</head>
+<body>
+<header>
+  <img src="eu.libormacak.Radar.svg" alt="">
+  <div><h1>Radar</h1><div>Mapa aktuálních hrozeb ve střední a severní Evropě</div></div>
+</header>
+<p><img class="shot" src="https://raw.githubusercontent.com/Imbecile6197/radar/main/screenshots/prehled.png" alt="Mapa a seznam hrozeb v aplikaci Radar"></p>
+<h2>Instalace</h2>
+<p><a class="button" href="radar.flatpakref">Nainstalovat Radar</a></p>
+<p>Otevře se v aplikaci Software. Nebo v terminálu:</p>
+<pre>flatpak install --user https://imbecile6197.github.io/radar/radar.flatpakref</pre>
+<p>Aktualizace pak instaluje aplikace Software nebo příkaz <code>flatpak update</code>.</p>
+<h2 lang="en">Installation</h2>
+<p lang="en">Click the button above to install with Software, or run the command in a terminal.
+Updates are installed by Software or by <code>flatpak update</code>.</p>
+<p class="muted">Radar není varovný systém. Řiď se oficiálními výstrahami a pokyny úřadů.<br>Radar is not a warning system. Follow official warnings.</p>
+<p class="muted">Vydání a licence: <a href="https://github.com/Imbecile6197/radar">github.com/Imbecile6197/radar</a></p>
+</body>
+</html>

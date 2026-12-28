@@ -1,0 +1,10 @@
+name: Nápad / Idea
+description: Nový zdroj dat nebo funkce
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Co by mělo přibýt a k čemu / What should be added and why
+      description: U zdroje dat přidej odkaz a licenci, pokud ji znáš.
+    validations: {required: true}

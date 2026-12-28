@@ -1,0 +1,41 @@
+Radar – licence freeware / Freeware License
+Copyright © 2026 Libor Macák. Všechna práva vyhrazena. All rights reserved.
+
+ČESKY
+
+1. Program Radar smíte zdarma používat. Některé datové zdroje, ze kterých
+   program čte (OpenSanctions, TeleGeography), dovolují jen nekomerční užití;
+   podmínky zdrojů musí dodržet uživatel.
+2. Program smíte šířit dál, ale jen zdarma a v nezměněné podobě, včetně
+   tohoto licenčního textu.
+3. Program nesmíte prodávat, upravovat, dekompilovat ani zpětně analyzovat,
+   pokud to nepovoluje zákon.
+4. Zdrojový kód není součástí této licence a zůstává majetkem autora.
+5. Radar není varovný systém. Údaje mohou být neúplné, opožděné nebo chybné.
+   Řiďte se oficiálními výstrahami a pokyny úřadů.
+6. Program se poskytuje „tak, jak je“, bez jakékoli záruky. Autor neodpovídá
+   za žádné škody vzniklé jeho používáním.
+
+ENGLISH
+
+1. You may use Radar free of charge. Some data sources the program reads
+   (OpenSanctions, TeleGeography) allow non-commercial use only; the user is
+   responsible for complying with the terms of the sources.
+2. You may redistribute the program, but only free of charge, unmodified,
+   and together with this license text.
+3. You may not sell, modify, decompile or reverse engineer the program,
+   except where permitted by law.
+4. The source code is not covered by this license and remains the property
+   of the author.
+5. Radar is not a warning system. Its data may be incomplete, delayed or
+   wrong. Follow official warnings and the instructions of authorities.
+6. The program is provided "as is", without warranty of any kind. The author
+   is not liable for any damages arising from its use.
+
+THIRD-PARTY SOFTWARE
+
+Radar contains MapLibre GL JS, © MapLibre contributors, licensed under the
+BSD 3-Clause License. The rules above do not apply to it. Its full license
+text is installed with the program and available at
+https://github.com/maplibre/maplibre-gl-js/blob/main/LICENSE.txt
+Country and region borders: Natural Earth (public domain).

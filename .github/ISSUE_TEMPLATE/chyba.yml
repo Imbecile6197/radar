@@ -1,0 +1,28 @@
+name: Chyba / Bug
+description: Něco nefunguje, nebo Radar hrozbu špatně zařadil
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Co se stalo / What happened
+      description: U špatně zařazené hrozby přidej její název a odkaz na zdroj.
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes:
+      label: Co jsi čekal(a) / What you expected
+  - type: input
+    id: version
+    attributes:
+      label: Verze Radaru / Radar version
+      description: Nabídka okna → O aplikaci Radar
+    validations: {required: true}
+  - type: input
+    id: system
+    attributes:
+      label: Systém / System
+      placeholder: Fedora 45, GNOME 51
+  - type: markdown
+    attributes:
+      value: Nevkládej sem klíče API ani svou přesnou polohu. / Do not post API keys or your exact location.
